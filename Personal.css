@@ -11,9 +11,41 @@ body {
 .skillset1-progress{
     width: 97%;
     height: 20px;
+    background-color: green;
+}
+.skillset2-container{
+    width: 100%;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.skillset2-progress{
+    width: 75%;
+    height: 20px;
+    background-color: yellow;
+    
+}
+.skillset3-container{
+    width: 100%;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.skillset3-progress{
+    width: 50%;
+    height: 20px;
+    background-color: red;
+}
+.skillset4-container{
+    width: 100%;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.skillset4-progress{
+    width: 10%;
+    height: 20px;
     background-color: purple;
-    text-align: center;
-    line-height: 20px;
 }
 .footer{
     background-color: #edd5ba;
