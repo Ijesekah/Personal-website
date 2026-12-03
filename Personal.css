@@ -1,0 +1,12 @@
+body {
+    background-color: #f5e9dc;
+    color: #50332d;
+}
+.footer{
+    background-color: #edd5ba;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+}
