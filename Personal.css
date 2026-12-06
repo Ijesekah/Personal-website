@@ -11,7 +11,7 @@ body {
 .skillset1-progress{
     width: 97%;
     height: 20px;
-    background-color: green;
+    background-color: orange;
 }
 .skillset2-container{
     width: 100%;
@@ -22,7 +22,7 @@ body {
 .skillset2-progress{
     width: 75%;
     height: 20px;
-    background-color: yellow;
+    background-color: skyblue;
     
 }
 .skillset3-container{
@@ -34,7 +34,7 @@ body {
 .skillset3-progress{
     width: 50%;
     height: 20px;
-    background-color: red;
+    background-color: yellow;
 }
 .skillset4-container{
     width: 100%;
@@ -45,7 +45,7 @@ body {
 .skillset4-progress{
     width: 10%;
     height: 20px;
-    background-color: purple;
+    background-color: red;
 }
 .footer{
     background-color: #edd5ba;
