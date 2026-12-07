@@ -25,6 +25,16 @@ body {
 .about{
     text-align: center;
 }
+.stats{
+    border: #edd5ba 2px solid;
+    border-radius: 14px;
+    display: grid ;
+    padding: 12px ;
+    background-color: white;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+}
 .engineering-card{
     background-color: white;
     border: 2px #edd5ba solid;
